@@ -1,0 +1,9 @@
+{
+  "version": "5.19.1",
+  "compatibleVersions": [
+    "5.17.0",
+    "5.19.1",
+    "5.19.1-mojang"
+  ],
+  "aarSha256": "b57125cb7d16253f0d65a80f7d3a4c3664effa711b8bdbb7f87fb572ce1624ed"
+}
